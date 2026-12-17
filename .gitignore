@@ -1,0 +1,19 @@
+# Fichiers déposés par les utilisateurs (rapports, images)
+uploads/*
+!uploads/.htaccess
+!uploads/rapports/
+!uploads/images/
+uploads/rapports/*
+uploads/images/*
+!uploads/rapports/.gitkeep
+!uploads/images/.gitkeep
+
+# Secrets / configuration locale
+.env
+includes/connexion.local.php
+
+# Archives et fichiers système
+*.zip
+.DS_Store
+Thumbs.db
+*.log
