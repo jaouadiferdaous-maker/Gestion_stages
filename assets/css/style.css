@@ -1,0 +1,7 @@
+/* Gestion des Stages — compatibilité.
+   L'ancien style.css a été fusionné dans le design system unique
+   assets/css/app.css (qui remplace aussi Bootstrap/FontAwesome CDN).
+   Ce fichier ne subsiste que pour les éventuels anciens liens :
+   il charge app.css, en local, sans aucune ressource externe.
+   Les pages doivent lier directement app.css. */
+@import url("app.css");
